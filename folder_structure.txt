@@ -1,0 +1,17 @@
+
+
+
+car_rental_api/
+│── main.py
+│── requirements.txt
+│── database.py
+│── models.py
+│── crud.py
+│── schemas.py
+│
+├── routers/
+│   ├── cars.py
+│   ├── customers.py
+│   └── rentals.py
+│
+└── __init__.py
